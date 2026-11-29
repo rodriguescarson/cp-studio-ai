@@ -466,7 +466,7 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@types/vscode": "^1.120.0",
     "mocha": "^12.0.3",
     "typescript": "^6.0.3"
